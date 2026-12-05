@@ -21,7 +21,7 @@ Calculadora de sub-rede CIDR/VLSM **100% client-side**, responsiva, funciona off
 
 ## 🚀 Demo Online
 
-👉 **https://otaviogaldinoo.github.io/subnet-calc/**
+👉 **https://otaviogaldinoo.github.io/calculadora-ips-submask/**
 
 ## 📱 Como usar no celular
 
@@ -33,8 +33,8 @@ Calculadora de sub-rede CIDR/VLSM **100% client-side**, responsiva, funciona off
 
 ```bash
 # Clone o repositório
-git clone https://github.com/otaviogaldinoo/subnet-calc.git
-cd subnet-calc
+git clone https://github.com/otaviogaldinoo/calculadora-ips-submask.git
+cd calculadora-ips-submask
 
 # Sirva localmente (qualquer static server)
 # Opção 1: Python
@@ -51,23 +51,23 @@ Acesse `http://localhost:8000`
 
 ## 📦 Deploy no GitHub Pages
 
-1. Crie um repositório público chamado `subnet-calc`
+1. Crie um repositório público chamado `calculadora-ips-submask`
 2. Faça push dos arquivos:
    ```bash
    git init
    git add .
    git commit -m "feat: initial commit"
    git branch -M main
-   git remote add origin https://github.com/SEU_USUARIO/subnet-calc.git
+   git remote add origin https://github.com/SEU_USUARIO/calculadora-ips-submask.git
    git push -u origin main
    ```
 3. No GitHub: **Settings** → **Pages** → Source: `Deploy from a branch` → Branch: `main` / `/ (root)` → Save
-4. Aguarde ~1 min → seu site estará em `https://SEU_USUARIO.github.io/subnet-calc/`
+4. Aguarde ~1 min → seu site estará em `https://SEU_USUARIO.github.io/calculadora-ips-submask/`
 
 ## 📁 Estrutura
 
 ```
-subnet-calc/
+calculadora-ips-submask/
 ├── index.html      # Estrutura HTML semântica
 ├── style.css       # Mobile-first, CSS custom properties, dark mode
 ├── app.js          # Lógica pura (sem dependências) + UI
@@ -123,3 +123,4 @@ MIT License — veja [LICENSE](LICENSE) para detalhes.
 
 Desenvolvido por **Otávio Galdino** — Técnico em Redes de Computadores
 [GitHub](https://github.com/otaviogaldinoo) • [LinkedIn](https://linkedin.com/in/otaviogaldinoo)
+• [Demo](https://otaviogaldinoo.github.io/calculadora-ips-submask/)
